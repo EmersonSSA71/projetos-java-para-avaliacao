@@ -12,23 +12,18 @@ public class Funcionarios {
         this.tipoDeContrato = tipoDeContrato;
         this.idade = idade;
     }
-
     public LocalDate getDataNascimento() {
         return dataNascimento;
     }
-
     public double getSalario() {
         return salario;
     }
-
     public String getTipoDeContrato() {
         return tipoDeContrato;
     }
-
     public int getIdade() {
         return idade;
     }
-
     @Override
     public String toString() {
         return "Tipo de contrato (" + getTipoDeContrato() + ")" + "| Idade (" + getIdade() + ")" + "| " +

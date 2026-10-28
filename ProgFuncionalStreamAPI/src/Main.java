@@ -2,10 +2,8 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
-
 public class Main {
     public static void main(String[] args) {
-
         System.out.println("Primeiro método: ");
         Funcionarios funcionario1 = new Funcionarios(LocalDate.of(1975, 4, 14), 1300.90, "CLT", 51);
         Funcionarios funcionario2 = new Funcionarios(LocalDate.of(1977, 5, 14), 1999.90, "PJ", 49);
@@ -22,9 +20,9 @@ public class Main {
         funcionariosList.add(funcionario5);
         funcionariosList.add(funcionario6);
         funcionariosList.add(funcionario7);
-        funcionariosList.stream().filter(f -> f.getDataNascimento().getYear() >= 1975 && f.getDataNascimento().getYear() <= 1985 && f.getSalario() <= 3000.00)
+        funcionariosList.stream().filter(f -> f.getDataNascimento().getYear() >= 1975 && f.getDataNascimento().getYear() <= 1985 &&
+                        f.getSalario() <= 3000.00)
                 .forEach(System.out::println);
-
         System.out.println("\nSegundo método: ");
         List<Integer> nInteiros = List.of(1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
         int somarPares = nInteiros.stream().filter(n -> n % 2 == 0).mapToInt(n -> n).sum();
